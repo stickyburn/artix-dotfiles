@@ -390,7 +390,7 @@
   },
   // remote dev
   "remote.SSH.remotePlatform": {
-    "refyne": "linux",
+    "hyprcloud": "linux",
     "runpod": "linux"
   },
   "workbench.statusBar.visible": false,

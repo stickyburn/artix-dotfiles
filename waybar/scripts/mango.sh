@@ -12,14 +12,8 @@ case "${1:-}" in
                  tooltip: (.title // "")}
             '
         ;;
-    sleep)
-        mmsg get all-monitors | jq -r '.monitors[].name' |
-            while IFS= read -r output; do
-                mmsg dispatch "sleep_monitor,$output"
-            done
-        ;;
     *)
-        echo "Usage: $0 {window|sleep}" >&2
+        echo "Usage: $0 {window}" >&2
         exit 2
         ;;
 esac

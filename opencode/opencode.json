@@ -33,10 +33,7 @@
           "mcp",
           "--tools",
           "core"
-        ],
-        "environment": {
-          "AGENT_BROWSER_CONFIG": "{env:XDG_CONFIG_HOME}/agent-browser/config.json"
-        }
+        ]
       }
     }
   },

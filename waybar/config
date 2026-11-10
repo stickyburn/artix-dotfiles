@@ -20,8 +20,5 @@
     },
     "group/context": {
         "modules": ["custom/window"]
-    },
-    "custom/idle": {
-        "on-click": "~/.config/waybar/scripts/mango.sh sleep"
     }
 }

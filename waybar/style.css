@@ -48,8 +48,7 @@ window#waybar.hidden {
 #custom-network,
 #cpu,
 #memory,
-#custom-notifications,
-#custom-idle {
+#custom-notifications {
   padding: 0 8px;
   border-radius: 5px;
   transition-property: background-color, color;
@@ -208,19 +207,12 @@ window#waybar.hidden {
   color: @accent;
 }
 
-#custom-idle {
-  color: @foreground_muted;
-  border-left: 1px solid @border;
-  margin-left: 3px;
-}
-
 #custom-city-selector:hover,
 #custom-multi-weather:hover,
 #custom-network:hover,
 #cpu:hover,
 #memory:hover,
-#custom-notifications:hover,
-#custom-idle:hover {
+#custom-notifications:hover {
   background: @selection_bg;
   color: @foreground;
 }

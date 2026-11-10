@@ -44,8 +44,7 @@
             "custom/network",
             "cpu",
             "memory",
-            "custom/notifications",
-            "custom/idle"
+            "custom/notifications"
         ]
     },
     "cpu": {
@@ -59,10 +58,6 @@
         "tooltip": false,
         "interval": 5,
         "on-click": "~/.config/waybar/scripts/launch_btop.sh"
-    },
-    "custom/idle": {
-        "format": "󰌾",
-        "tooltip-format": "Turn off displays"
     },
     "custom/notifications": {
         "format": "{icon}",

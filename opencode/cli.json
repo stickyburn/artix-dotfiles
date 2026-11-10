@@ -8,9 +8,7 @@
     "variant.list": "<leader>e",
     "prompt.editor": "none",
     "command.palette.show": "ctrl+p",
-    "session.sidebar.toggle": "ctrl+shift+e",
-    "input.undo": "ctrl+z",
-    "terminal.suspend": "none"
+    "session.sidebar.toggle": "ctrl+shift+e"
   },
   "scroll": {
     "acceleration": true
@@ -22,7 +20,7 @@
     "wrap": "word"
   },
   "session": {
-    "sidebar": "auto",
+    "sidebar": "hide",
     "scrollbar": false,
     "thinking": "hide",
     "permissions": "autoaccept"
