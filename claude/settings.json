@@ -34,9 +34,13 @@
     "defaultMode": "auto"
   },
   "model": "opus",
+  "feedbackDrafts": "off",
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
       "effortLevel": "xhigh"
     }
   },
@@ -46,6 +50,5 @@
   "showThinkingSummaries": true,
   "skipWorkflowUsageWarning": true,
   "theme": "custom:hyprway",
-  "verbose": false,
-  "feedbackDrafts": "off"
+  "verbose": false
 }

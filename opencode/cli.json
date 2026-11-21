@@ -17,13 +17,19 @@
     "paste": "full"
   },
   "diffs": {
-    "wrap": "word"
+    "wrap": "word",
+    "single": true
   },
   "session": {
     "sidebar": "hide",
     "scrollbar": false,
     "thinking": "hide",
-    "permissions": "autoaccept"
+    "verbosity": "high",
+    "permissions": "autoaccept",
+    "grouping": "auto"
   },
-  "animations": true
+  "animations": true,
+  "tabs": {
+    "mode": "on"
+  }
 }
