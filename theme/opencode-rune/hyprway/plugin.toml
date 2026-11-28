@@ -1,0 +1,5 @@
+id = "hyprway"
+name = "Hyprway"
+version = "1.0.0"
+contract = "1.0"
+description = "Hyprway, generated from the OpenCode CLI theme"

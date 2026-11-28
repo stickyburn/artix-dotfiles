@@ -499,6 +499,176 @@ function renderOpenCode() {
   }, null, 2);
 }
 
+function renderOpenCodeRune() {
+  const mix = (from, to, amount) => "#" + [1, 3, 5].map((offset) => {
+    const start = parseInt(from.slice(offset, offset + 2), 16);
+    const end = parseInt(to.slice(offset, offset + 2), 16);
+    return Math.round(start + (end - start) * amount).toString(16).padStart(2, "0");
+  }).join("");
+  const alpha = (hex, amount) => hex + Math.round(amount * 255).toString(16).padStart(2, "0");
+  const c = (name, light) => light ? lightRole(name) : role(name);
+
+  const tokens = (light) => {
+    const bg = c("background", light);
+    const panel = c("panel_bg", light);
+    const elevated = c("elevated_bg", light);
+    const selection = c("selection_bg", light);
+    const border = c("border", light);
+    const fg = c("foreground", light);
+    const muted = c("foreground_muted", light);
+    const accent = c("accent", light);
+    const danger = c("danger", light);
+    const focus = c("focus", light);
+    const success = c("success", light);
+    const faint = mix(muted, bg, light ? 0.35 : 0.3);
+    const layer3 = mix(elevated, border, 0.35);
+    const layer4 = mix(elevated, border, 0.6);
+    const out = {
+      "background-bg-base": bg,
+      "background-bg-deep": mix(bg, "#000000", light ? 0.05 : 0.3),
+      "background-bg-layer-01": panel,
+      "background-bg-layer-02": mix(elevated, border, 0.2),
+      "background-bg-layer-03": layer3,
+      "background-bg-layer-04": layer4,
+      "background-bg-contrast": fg,
+      "background-bg-accent": accent,
+      "background-bg-button-neutral": light ? bg : panel,
+      "background-bg-icon-button-contrast": fg,
+      "background-bg-inverse": fg,
+      "background-bg-code-path": selection,
+      "text-text-base": fg,
+      "text-text-muted": muted,
+      "text-text-faint": faint,
+      "text-text-accent": accent,
+      "text-text-accent-hover": focus,
+      "text-text-inverse": bg,
+      "text-text-contrast": bg,
+      "text-text-code-accent": accent,
+      "text-text-code-path": focus,
+      "icon-icon-base": fg,
+      "icon-icon-muted": muted,
+      "icon-icon-faint": faint,
+      "icon-icon-contrast": bg,
+      "icon-icon-inverse": bg,
+      "icon-icon-accent": accent,
+      "icon-icon-accent-hover": focus,
+      "border-border-base": border,
+      "border-border-muted": mix(border, bg, light ? 0.55 : 0.5),
+      "border-border-strong": mix(border, fg, 0.3),
+      "border-border-inverse": fg,
+      "border-border-focus": focus,
+      "overlay-simple-overlay-hover": light ? alpha("#000000", 0.04) : alpha("#ffffff", 0.06),
+      "overlay-simple-overlay-pressed": light ? alpha("#000000", 0.08) : alpha("#ffffff", 0.1),
+      "overlay-simple-overlay-contrast-hover": light ? alpha("#ffffff", 0.12) : alpha("#000000", 0.24),
+      "overlay-simple-overlay-contrast-pressed": light ? alpha("#ffffff", 0.24) : alpha("#000000", 0.4),
+      "overlay-simple-overlay-scrim": light ? alpha("#000000", 0.4) : alpha("#000000", 0.6),
+      "agent-plan-solid": focus,
+      "agent-build-solid": success,
+      "agent-explore-solid": accent,
+      "agent-review-solid": danger,
+      "agent-writer-solid": focus,
+      "illustration-illustration-layer-01": panel,
+      "illustration-illustration-layer-02": layer3,
+      "illustration-illustration-layer-03": layer4,
+      "blue-500": focus,
+      "grey-300": light ? layer3 : mix(panel, border, 0.5),
+      "grey-800": light ? fg : panel,
+      "text-stronger": fg,
+      "text-strong": fg,
+      "text-base": fg,
+      "text-weak": muted,
+      "background-stronger": panel,
+      "surface-raised-stronger-non-alpha": elevated,
+      "surface-raised-base-hover": mix(elevated, border, 0.5),
+      "icon-base": fg,
+      "icon-weak-base": muted,
+      "icon-warning-base": accent,
+      "icon-interactive-base": accent,
+      "syntax-comment": focus,
+      "syntax-string": success,
+      "syntax-keyword": accent,
+      "syntax-primitive": accent,
+      "syntax-property": accent,
+      "syntax-type": success,
+      "syntax-constant": danger,
+      "syntax-punctuation": muted,
+      "syntax-operator": focus,
+      "syntax-regexp": danger,
+      "syntax-info": focus,
+      "syntax-variable": fg,
+      "syntax-diff-add": success,
+      "syntax-diff-delete": danger,
+    };
+    const state = (name, tint) => {
+      out["state-bg-" + name] = mix(bg, tint, light ? 0.12 : 0.16);
+      out["state-fg-" + name] = tint;
+      out["state-border-" + name] = mix(bg, tint, light ? 0.32 : 0.28);
+    };
+    state("info", success);
+    state("success", success);
+    state("danger", danger);
+    state("warning", accent);
+    return out;
+  };
+
+  const seeds = (light) => ({
+    neutral: c("background", light),
+    primary: c("accent", light),
+    success: c("success", light),
+    warning: c("accent", light),
+    error: c("danger", light),
+    info: c("success", light),
+    interactive: c("focus", light),
+    diffAdd: c("success", light),
+    diffDelete: c("danger", light),
+  });
+
+  const luaMap = (values) => Object.entries(values).map(([name, value]) => "                [\"" + name + "\"] = " + JSON.stringify(value) + ",").join("\n");
+  const seedFields = (values) => Object.entries(values).map(([name, value]) => "                " + name + " = " + JSON.stringify(value) + ",").join("\n");
+
+  return [
+    "--!strict",
+    "local plugin = require(\"@opencode/plugin\")",
+    "",
+    "-- Generated by build.mjs from ../hyprway.json.",
+    "-- Rune builds before PR #1229 store this theme but do not draw it yet.",
+    "return plugin.defineWindow(function(ctx)",
+    "    ctx:AddTheme({",
+    "        id = \"hyprway\",",
+    "        name = \"Hyprway\",",
+    "        light = {",
+    "            seeds = {",
+    seedFields(seeds(true)),
+    "            },",
+    "            overrides = {",
+    luaMap(tokens(true)),
+    "            },",
+    "        },",
+    "        dark = {",
+    "            seeds = {",
+    seedFields(seeds(false)),
+    "            },",
+    "            overrides = {",
+    luaMap(tokens(false)),
+    "            },",
+    "        },",
+    "    })",
+    "end)",
+    "",
+  ].join("\n");
+}
+
+function renderOpenCodeRuneManifest() {
+  return [
+    "id = \"hyprway\"",
+    "name = \"Hyprway\"",
+    "version = \"1.0.0\"",
+    "contract = \"1.0\"",
+    "description = \"Hyprway, generated from the OpenCode CLI theme\"",
+    "",
+  ].join("\n");
+}
+
 function renderGtk() {
   const definitions = {
     theme_bg_color: role("background"),
@@ -611,6 +781,8 @@ write("yazi/flavors/hyprway-dark.yazi/tmtheme.xml", renderYaziTmTheme(roles, "Hy
 write("yazi/flavors/hyprway-light.yazi/flavor.toml", renderYaziFlavor(lightRoles));
 write("yazi/flavors/hyprway-light.yazi/tmtheme.xml", renderYaziTmTheme(lightRoles, "Hyprway Light"));
 write("opencode/themes/hyprway.json", renderOpenCode());
+write("theme/opencode-rune/hyprway/plugin.toml", renderOpenCodeRuneManifest());
+write("theme/opencode-rune/hyprway/init.luau", renderOpenCodeRune());
 write("claude/themes/hyprway.json", renderClaude());
 write("claude/themes/hyprway-light.json", renderClaude("light"));
 write("gtk-3.0/gtk.css", renderGtk());
