@@ -24,8 +24,13 @@ finder = [
 
 pdf = [{ run = 'vivaldi %s', orphan = true, for = "linux", desc = "Vivaldi" }]
 
+image = [{ run = 'vivaldi %s', orphan = true, for = "linux", desc = "Vivaldi" }]
+
 [open]
-prepend_rules = [{ mime = "application/pdf", use = ["pdf", "open"] }]
+prepend_rules = [
+  { mime = "image/*", use = ["image", "open"] },
+  { mime = "application/pdf", use = ["pdf", "open"] },
+]
 
 rules = [
   { url = "*", use = [
