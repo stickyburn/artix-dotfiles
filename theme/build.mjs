@@ -764,6 +764,45 @@ function renderClaude(scheme = "dark") {
   }, null, 2);
 }
 
+// Pi themes are single-appearance, so dark and light are rendered as separate files.
+function renderPi(schemeRoles, light) {
+  const r = (name) => color(schemeRoles[name]);
+  const c = (dark, bright) => color(light ? bright : dark);
+  const vars = {
+    text: r("foreground"), muted: r("foreground_muted"), accent: r("accent"),
+    violet: r("focus"), mint: r("success"), signal: r("danger"), border: r("border"),
+    panel: r("panel_bg"), raised: r("elevated_bg"), selection: r("selection_bg"),
+    diffAddedBg: c("surface", "mint_tint"), diffRemovedBg: c("edge", "lavender_light"),
+  };
+  return JSON.stringify({
+    $schema: "https://pi.dev/schemas/theme.schema.json",
+    name: light ? "hyprway-light" : "hyprway",
+    appearance: light ? "light" : "dark",
+    vars,
+    colors: {
+      accent: "accent", border: "muted", borderAccent: "accent", borderMuted: "border",
+      success: "mint", error: "signal", warning: "accent", muted: "muted", dim: "muted",
+      text: "text", thinkingText: "muted", selectedBg: "selection",
+      scrollbarTrack: "border", scrollbarThumb: "violet",
+      userMessageBg: "raised", userMessageText: "text",
+      customMessageBg: "panel", customMessageText: "muted", customMessageLabel: "violet",
+      toolPendingBg: "panel", toolSuccessBg: "diffAddedBg", toolErrorBg: "diffRemovedBg",
+      toolTitle: "text", toolOutput: "muted",
+      mdHeading: "accent", mdLink: "mint", mdLinkUrl: "muted", mdCode: "mint",
+      mdCodeBlock: "muted", mdCodeBlockBorder: "border", mdQuote: "accent",
+      mdQuoteBorder: "accent", mdHr: c("edge", "violet_light"), mdListBullet: "signal",
+      toolDiffAdded: "mint", toolDiffRemoved: "signal", toolDiffContext: "accent",
+      syntaxComment: "violet", syntaxKeyword: "accent", syntaxFunction: "mint",
+      syntaxVariable: "text", syntaxString: "mint", syntaxNumber: "signal",
+      syntaxType: "mint", syntaxOperator: "violet", syntaxPunctuation: "muted",
+      thinkingOff: "border", thinkingMinimal: "muted", thinkingLow: "mint",
+      thinkingMedium: "violet", thinkingHigh: "accent", thinkingXhigh: "signal",
+      thinkingMax: "signal", bashMode: "mint",
+    },
+    export: { pageBg: r("background"), cardBg: r("panel_bg"), infoBg: r("elevated_bg") },
+  }, null, 2);
+}
+
 write("waybar/theme.css", renderCss(roles));
 write("waybar/style-light.css", `@import url("style.css");\n\n${renderCss(lightRoles)}`);
 write("rofi/theme.rasi", renderRofi(roles));
@@ -785,6 +824,8 @@ write("theme/opencode-rune/hyprway/plugin.toml", renderOpenCodeRuneManifest());
 write("theme/opencode-rune/hyprway/init.luau", renderOpenCodeRune());
 write("claude/themes/hyprway.json", renderClaude());
 write("claude/themes/hyprway-light.json", renderClaude("light"));
+write("pi/themes/hyprway.json", renderPi(roles, false));
+write("pi/themes/hyprway-light.json", renderPi(lightRoles, true));
 write("gtk-3.0/gtk.css", renderGtk());
 write("gtk-4.0/gtk.css", renderGtk());
 

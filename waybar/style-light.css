@@ -1,7 +1,7 @@
 @import url("style.css");
 
 /* Generated from hyprway. */
-@define-color background #eee9ff;
+@define-color background #ffeaf2;
 @define-color panel_bg #eee1fc;
 @define-color elevated_bg #eee1fc;
 @define-color selection_bg #eee1fc;
@@ -12,4 +12,4 @@
 @define-color danger #bf1d68;
 @define-color focus #7740aa;
 @define-color success #197344;
-@define-color on_accent #eee9ff;
+@define-color on_accent #ffeaf2;
