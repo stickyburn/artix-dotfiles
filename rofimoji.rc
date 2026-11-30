@@ -1,0 +1,3 @@
+action=copy
+max-recent=0
+selector-args=-no-show-icons -theme-str 'element-text { font: "Optimistic Text 14"; }'
