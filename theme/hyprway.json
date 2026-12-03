@@ -11,13 +11,13 @@
     "violet": "#c79eff",
     "mint": "#98e4a7",
     "mint_tint": "#dffff8",
-    "background_light": "#ffeaf2",
+    "background_light": "#e4d4e8",
     "text_light": "#1F1221",
-    "pink_light": "#a62d68",
+    "pink_light": "#7c3f74",
     "violet_light": "#7740aa",
     "mint_light": "#197344",
     "signal_light": "#bf1d68",
-    "lavender_light": "#eee1fc"
+    "lavender_light": "#f3eaf6"
   },
   "roles": {
     "background": "background",

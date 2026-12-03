@@ -1,15 +1,15 @@
 @import url("style.css");
 
 /* Generated from hyprway. */
-@define-color background #ffeaf2;
-@define-color panel_bg #eee1fc;
-@define-color elevated_bg #eee1fc;
-@define-color selection_bg #eee1fc;
+@define-color background #e4d4e8;
+@define-color panel_bg #f3eaf6;
+@define-color elevated_bg #f3eaf6;
+@define-color selection_bg #f3eaf6;
 @define-color border #7740aa;
 @define-color foreground #1F1221;
 @define-color foreground_muted #2a1d31;
-@define-color accent #a62d68;
+@define-color accent #7c3f74;
 @define-color danger #bf1d68;
 @define-color focus #7740aa;
 @define-color success #197344;
-@define-color on_accent #ffeaf2;
+@define-color on_accent #e4d4e8;
