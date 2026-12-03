@@ -238,9 +238,9 @@
         "200": "#1F1221",
         "300": "#251829",
         "400": "#2a1d31",
-        "500": "#8f8494",
-        "600": "#f3eaf6",
-        "700": "#f3eaf6",
+        "500": "#8c7f97",
+        "600": "#eee1fc",
+        "700": "#eee1fc",
         "800": "#e4d4e8",
         "900": "#e4d4e8"
       },
@@ -282,14 +282,14 @@
         "900": "#e4d4e8"
       },
       "accent": {
-        "100": "#65345f",
-        "200": "#7c3f74",
-        "300": "#8b5485",
-        "400": "#9a6a95",
-        "500": "#a97fa6",
-        "600": "#b794b6",
-        "700": "#c6a9c7",
-        "800": "#d5bfd7",
+        "100": "#842656",
+        "200": "#a62d68",
+        "300": "#af457a",
+        "400": "#b85d8d",
+        "500": "#c1759f",
+        "600": "#c98cb1",
+        "700": "#d2a4c3",
+        "800": "#dbbcd6",
         "900": "#e4d4e8"
       },
       "interactive": {
@@ -343,7 +343,7 @@
           "base": "#bf1d68"
         },
         "warning": {
-          "base": "#7c3f74"
+          "base": "#a62d68"
         },
         "success": {
           "base": "#197344"
@@ -402,12 +402,12 @@
       "text": {
         "added": "#197344",
         "removed": "#bf1d68",
-        "context": "#7c3f74",
+        "context": "#a62d68",
         "hunkHeader": "#7740aa"
       },
       "background": {
         "added": "#dffff8",
-        "removed": "#f3eaf6",
+        "removed": "#eee1fc",
         "context": "#e4d4e8"
       },
       "highlight": {
@@ -415,16 +415,16 @@
         "removed": "#bf1d68"
       },
       "lineNumber": {
-        "text": "#7c3f74",
+        "text": "#a62d68",
         "background": {
           "added": "#dffff8",
-          "removed": "#f3eaf6"
+          "removed": "#eee1fc"
         }
       }
     },
     "syntax": {
       "comment": "#7740aa",
-      "keyword": "#7c3f74",
+      "keyword": "#a62d68",
       "function": "#197344",
       "variable": "#1F1221",
       "string": "#197344",
@@ -435,12 +435,12 @@
     },
     "markdown": {
       "text": "#1F1221",
-      "heading": "#7c3f74",
+      "heading": "#a62d68",
       "link": "#197344",
       "linkText": "#7740aa",
       "code": "#197344",
-      "blockQuote": "#7c3f74",
-      "emphasis": "#7c3f74",
+      "blockQuote": "#a62d68",
+      "emphasis": "#a62d68",
       "strong": "#1F1221",
       "horizontalRule": "#7740aa",
       "listItem": "#bf1d68",
