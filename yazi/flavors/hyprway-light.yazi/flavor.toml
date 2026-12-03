@@ -1,36 +1,36 @@
 # Generated from hyprway.
 [indicator]
 preview = {}
-current = { fg = "#e4d4e8", bg = "#7740aa" }
-parent = { fg = "#e4d4e8", bg = "#7740aa" }
+current = { fg = "#eee1f1", bg = "#7740aa" }
+parent = { fg = "#eee1f1", bg = "#7740aa" }
 
 [mgr]
-cwd = { fg = "#e4d4e8", bg = "#e4d4e8" }
+cwd = { fg = "#eee1f1", bg = "#eee1f1" }
 
 [mode]
-normal_main = { fg = "#e4d4e8", bg = "#e4d4e8" }
-normal_alt = { fg = "#e4d4e8", bg = "#e4d4e8" }
-select_main = { fg = "#e4d4e8", bg = "#e4d4e8" }
-select_alt = { fg = "#e4d4e8", bg = "#e4d4e8" }
-unset_main = { fg = "#e4d4e8", bg = "#e4d4e8" }
-unset_alt = { fg = "#e4d4e8", bg = "#e4d4e8" }
+normal_main = { fg = "#eee1f1", bg = "#eee1f1" }
+normal_alt = { fg = "#eee1f1", bg = "#eee1f1" }
+select_main = { fg = "#eee1f1", bg = "#eee1f1" }
+select_alt = { fg = "#eee1f1", bg = "#eee1f1" }
+unset_main = { fg = "#eee1f1", bg = "#eee1f1" }
+unset_alt = { fg = "#eee1f1", bg = "#eee1f1" }
 
 [status]
-overall = { fg = "#e4d4e8", bg = "#e4d4e8" }
-perm_type = { fg = "#e4d4e8", bg = "#e4d4e8" }
-perm_read = { fg = "#e4d4e8", bg = "#e4d4e8" }
-perm_write = { fg = "#e4d4e8", bg = "#e4d4e8" }
-perm_exec = { fg = "#e4d4e8", bg = "#e4d4e8" }
-perm_sep = { fg = "#e4d4e8", bg = "#e4d4e8" }
-progress_label = { fg = "#e4d4e8", bg = "#e4d4e8" }
-progress_normal = { fg = "#e4d4e8", bg = "#e4d4e8" }
-progress_error = { fg = "#e4d4e8", bg = "#e4d4e8" }
+overall = { fg = "#eee1f1", bg = "#eee1f1" }
+perm_type = { fg = "#eee1f1", bg = "#eee1f1" }
+perm_read = { fg = "#eee1f1", bg = "#eee1f1" }
+perm_write = { fg = "#eee1f1", bg = "#eee1f1" }
+perm_exec = { fg = "#eee1f1", bg = "#eee1f1" }
+perm_sep = { fg = "#eee1f1", bg = "#eee1f1" }
+progress_label = { fg = "#eee1f1", bg = "#eee1f1" }
+progress_normal = { fg = "#eee1f1", bg = "#eee1f1" }
+progress_error = { fg = "#eee1f1", bg = "#eee1f1" }
 
 [pick]
 border = { fg = "#7740aa" }
 
 [pick.active]
-fg = "#e4d4e8"
+fg = "#eee1f1"
 bg = "#7740aa"
 
 [pick.inactive]

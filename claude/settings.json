@@ -30,11 +30,11 @@
       "Bash(git rev-parse *)",
       "Bash(sed -n *)"
     ],
+    "deny": [],
     "ask": [
       "Bash(git commit *)",
       "Bash(git push *)"
     ],
-    "deny": [],
     "defaultMode": "auto"
   },
   "model": "opus",

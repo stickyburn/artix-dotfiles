@@ -11,13 +11,13 @@ local color = {
   violet = "#c79eff",
   mint = "#98e4a7",
   mint_tint = "#dffff8",
-  background_light = "#e4d4e8",
+  background_light = "#eee1f1",
   text_light = "#1F1221",
   pink_light = "#a62d68",
   violet_light = "#7740aa",
   mint_light = "#197344",
   signal_light = "#bf1d68",
-  lavender_light = "#eee1fc",
+  lavender_light = "#e6d9fb",
 }
 
 local theme = {
