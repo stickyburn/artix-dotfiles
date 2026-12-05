@@ -1,5 +1,5 @@
 alias grep='rg'
-alias l='ls -a'
+alias l='eza -a --icons'
 alias e='yazi'
 alias claude-personal='CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude-personal" claude'
 
