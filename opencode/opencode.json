@@ -79,6 +79,7 @@
   "experimental": {
     "todo": true,
     "artifacts": true,
-    "subagent_depth": 2
+    "subagent_depth": 2,
+    "home_memory": false
   }
 }
