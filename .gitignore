@@ -81,7 +81,7 @@ zsh/.zhistory
 
 zsh/.zsh_history
 zsh/.zcompdump
-zsh/db.zo
+zsh/db.txt
 
 # ── secrets / credentials ────────────────────────
 rclone/rclone.conf
