@@ -1,7 +1,7 @@
 {
     "layer": "top",
     "position": "top",
-    "height": 34,
+    "height": 32,
     "expand-right": true,
     "prefer-dark-theme": true,
     "modules-left": [
@@ -10,7 +10,6 @@
         "custom/multi-weather"
     ],
     "modules-right": [
-        "group/context",
         "group/telemetry"
     ],
     "custom/city-selector": {
@@ -34,10 +33,6 @@
         "return-type": "json",
         "signal": 10
     },
-    "group/context": {
-        "orientation": "inherit",
-        "expand": true
-    },
     "group/telemetry": {
         "orientation": "inherit",
         "modules": [
@@ -51,13 +46,13 @@
         "format": "󰍛 {usage}%",
         "tooltip": false,
         "interval": 5,
-        "on-click": "~/.config/waybar/scripts/launch_btop.sh"
+        "on-click": "~/.config/waybar/scripts/launch-btop.sh"
     },
     "memory": {
         "format": "󱩙 {percentage}%",
         "tooltip": false,
         "interval": 5,
-        "on-click": "~/.config/waybar/scripts/launch_btop.sh"
+        "on-click": "~/.config/waybar/scripts/launch-btop.sh"
     },
     "custom/notifications": {
         "format": "{icon}",
@@ -81,8 +76,8 @@
     "custom/network": {
         "format": "{}",
         "interval": 2,
-        "exec": "~/.config/waybar/scripts/network_status.sh",
+        "exec": "~/.config/waybar/scripts/network-status.sh",
         "return-type": "json",
-        "on-click": "~/.config/waybar/scripts/launch_btop.sh"
+        "on-click": "~/.config/waybar/scripts/launch-btop.sh"
     }
 }

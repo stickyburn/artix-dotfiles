@@ -19,7 +19,7 @@ swaync >/dev/null 2>&1 &
 swaybg -i ~/Pictures/wallpapers/japanese_hypercar.png -m fill >/dev/null 2>&1 &
 
 # top bar
-waybar &
+waybar >/dev/null 2>&1 &
 
 # bluetooth
 blueman-applet >/dev/null 2>&1 &

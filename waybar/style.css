@@ -24,11 +24,12 @@ window#waybar.hidden {
   background: @background;
   border: 1px solid @border;
   border-radius: 8px;
-  margin-top: 4px;
+  margin-top: 6px;
+  min-height: 24px;
 }
 
 .modules-left {
-  margin-left: 8px;
+  margin-left: 12px;
   padding: 0 6px;
 }
 
@@ -38,7 +39,7 @@ window#waybar.hidden {
 }
 
 #telemetry {
-  margin-right: 8px;
+  margin-right: 12px;
   padding: 0 6px;
 }
 
@@ -129,7 +130,7 @@ window#waybar.hidden {
   background: transparent;
   border-radius: 99px;
   min-width: 28px;
-  min-height: 28px;
+  min-height: 24px;
   margin: 0;
   padding: 0;
   animation: none;
@@ -141,7 +142,7 @@ window#waybar.hidden {
   border-radius: 99px;
   min-width: 8px;
   min-height: 8px;
-  margin: 10px 0;
+  margin: 8px 0;
 }
 
 #workspaces.mango button.active label {
@@ -156,26 +157,6 @@ window#waybar.hidden {
 #workspaces.mango button.urgent label {
   background: @danger;
   animation: urgent-breathe 1.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-}
-
-#custom-window {
-  background: @background;
-  color: @foreground_muted;
-  border: 1px solid @border;
-  border-radius: 8px;
-  margin: 4px 12px 0 8px;
-  padding: 0 12px;
-  font-family: "Optimistic Text";
-  font-weight: 500;
-  transition-property: background-color, border-color, color, opacity;
-  transition-duration: 170ms;
-  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-#custom-window:hover {
-  background: @selection_bg;
-  color: @focus;
-  border-color: @focus;
 }
 
 #custom-network {

@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-config="$HOME/.config/waybar/scripts/cities_config.json"
+config="$HOME/.config/waybar/scripts/cities-config.json"
 state_dir="${XDG_RUNTIME_DIR:-${TMPDIR:-/tmp}/waybar-$UID}"
 state_file="$state_dir/waybar-city"
 mkdir -p "$state_dir"

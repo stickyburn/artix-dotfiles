@@ -63,8 +63,8 @@
           "label": "Night light",
           "type": "toggle",
           "active": false,
-          "command": "$HOME/.config/mango/scripts/restart_wlsunset.sh",
-          "update-command": "$HOME/.config/mango/scripts/restart_wlsunset.sh status"
+          "command": "$HOME/.config/mango/scripts/restart-wlsunset.sh",
+          "update-command": "$HOME/.config/mango/scripts/restart-wlsunset.sh status"
         }
       ]
     },
@@ -75,8 +75,8 @@
       "min_limit": 2000,
       "max_limit": 6500,
       "value_scale": 0,
-      "cmd_getter": "$HOME/.config/mango/scripts/restart_wlsunset.sh get",
-      "cmd_setter": "$HOME/.config/mango/scripts/restart_wlsunset.sh set $value"
+      "cmd_getter": "$HOME/.config/mango/scripts/restart-wlsunset.sh get",
+      "cmd_setter": "$HOME/.config/mango/scripts/restart-wlsunset.sh set $value"
     },
     "volume": {
       "label": "Volume",
