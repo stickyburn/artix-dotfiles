@@ -44,10 +44,6 @@ VSCodium/User/Backups/
 VSCodium/User/snippets/
 VSCodium/User/chatLanguageModels.json
 
-# codex
-codex
-Codex
-
 # claude
 claude*/.credentials.json
 claude*/.claude.json*
